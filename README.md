@@ -27,4 +27,23 @@ Connect With Me
 
 ⭐ Always learning, building and growing!
 
+---
 
+## 💻 Languages & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,python,c,html,css,js,git,github,vscode" />
+</p>
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=soubhagya-web&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=soubhagya-web&layout=compact&theme=tokyonight)
+
+---
+
+### 🌱 My Developer Journey
+Learning, building and improving every day.
+
+**Thanks for visiting my profile! ⭐**
